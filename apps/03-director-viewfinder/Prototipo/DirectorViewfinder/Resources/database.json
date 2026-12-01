@@ -1,0 +1,331 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-01",
+  "notes": "Dimensiones en mm del area de sensor REALMENTE usada por cada modo. verified=false: dato derivado (pitch x resolucion) o no confirmado con fuente oficial; revisar antes de publicar. scaled=true: el modo graba una resolucion escalada desde un area mayor (el pitch aparente no es el fisico).",
+  "cameras": [
+    {
+      "id": "arri-alexa-35", "brand": "ARRI", "model": "ALEXA 35", "category": "cine", "mount": "LPL",
+      "sensorWidthMM": 27.99, "sensorHeightMM": 19.22, "verified": true,
+      "source": "https://www.arri.com/resource/blob/296424/88454a5a3dee9fe1d3fd68e75aa3411e/alexa-35-recording-format-poster-data.pdf",
+      "modes": [
+        { "id": "4k6-og", "name": "4.6K 3:2 Open Gate", "widthMM": 27.99, "heightMM": 19.22, "resolution": { "width": 4608, "height": 3164 }, "verified": true },
+        { "id": "4k6-169", "name": "4.6K 16:9", "widthMM": 27.99, "heightMM": 15.75, "resolution": { "width": 4608, "height": 2592 }, "verified": false, "note": "Altura derivada del pitch de Open Gate" },
+        { "id": "4k-169", "name": "4K 16:9", "widthMM": 24.88, "heightMM": 14.00, "resolution": { "width": 4096, "height": 2304 }, "verified": false },
+        { "id": "3k3-65", "name": "3.3K 6:5 (anamorfico)", "widthMM": 20.22, "heightMM": 16.95, "resolution": { "width": 3328, "height": 2790 }, "verified": false }
+      ]
+    },
+    {
+      "id": "arri-alexa-mini-lf", "brand": "ARRI", "model": "ALEXA Mini LF", "category": "cine", "mount": "LPL",
+      "sensorWidthMM": 36.70, "sensorHeightMM": 25.54, "verified": true,
+      "source": "https://www.arri.com/resource/blob/261224/0654da7b1dda042b23b1b6c254c1f8c3/alexa-mini-lf-flyer-technical-data-sheet-data.pdf",
+      "modes": [
+        { "id": "4k5-og", "name": "4.5K LF 3:2 Open Gate", "widthMM": 36.70, "heightMM": 25.54, "resolution": { "width": 4448, "height": 3096 }, "verified": true },
+        { "id": "4k3-uhd", "name": "4.3K LF 16:9 UHD (ProRes)", "widthMM": 35.64, "heightMM": 20.05, "resolution": { "width": 3840, "height": 2160 }, "verified": true, "scaled": true },
+        { "id": "3k8-uhd", "name": "3.8K LF 16:9 UHD (ARRIRAW)", "widthMM": 31.68, "heightMM": 17.82, "resolution": { "width": 3840, "height": 2160 }, "verified": true },
+        { "id": "4k5-239", "name": "4.5K LF 2.39:1", "widthMM": 36.70, "heightMM": 15.31, "resolution": { "width": 4448, "height": 1856 }, "verified": false }
+      ]
+    },
+    {
+      "id": "arri-alexa-mini", "brand": "ARRI", "model": "ALEXA Mini", "category": "cine", "mount": "PL",
+      "sensorWidthMM": 28.25, "sensorHeightMM": 18.17, "verified": true,
+      "source": "https://www.arri.com/resource/blob/178064/d84031615b6bf09446aeb7972066b129/alexa-mini-recording-areas-surround-views-and-framelines-sup-4-0-data.pdf",
+      "modes": [
+        { "id": "3k4-og", "name": "3.4K Open Gate", "widthMM": 28.25, "heightMM": 18.17, "resolution": { "width": 3424, "height": 2202 }, "verified": true },
+        { "id": "2k8-43", "name": "2.8K 4:3 (anamorfico)", "widthMM": 23.76, "heightMM": 17.82, "resolution": { "width": 2880, "height": 2160 }, "verified": false },
+        { "id": "uhd-169", "name": "4K UHD 16:9 (desde 3.2K)", "widthMM": 26.40, "heightMM": 14.85, "resolution": { "width": 3840, "height": 2160 }, "verified": false, "scaled": true },
+        { "id": "hd-169", "name": "HD 16:9", "widthMM": 23.76, "heightMM": 13.37, "resolution": { "width": 1920, "height": 1080 }, "verified": false, "scaled": true }
+      ]
+    },
+    {
+      "id": "red-v-raptor-8k-vv", "brand": "RED", "model": "V-RAPTOR 8K VV", "category": "cine", "mount": "RF",
+      "sensorWidthMM": 40.96, "sensorHeightMM": 21.60, "verified": true,
+      "source": "https://docs.red.com/955-0199/955-0199_V1.2_Rev_A_RED_PS_V-RAPTOR_Operation_Guide/Content/C_TechSpecs/Specs_V-RAPTOR.htm",
+      "modes": [
+        { "id": "8k-179", "name": "8K VV 17:9", "widthMM": 40.96, "heightMM": 21.60, "resolution": { "width": 8192, "height": 4320 }, "verified": true },
+        { "id": "8k-239", "name": "8K VV 2.4:1", "widthMM": 40.96, "heightMM": 17.07, "resolution": { "width": 8192, "height": 3414 }, "verified": false },
+        { "id": "6k-s35", "name": "6K S35 17:9 (recorte)", "widthMM": 30.72, "heightMM": 16.20, "resolution": { "width": 6144, "height": 3240 }, "verified": false, "note": "Derivado del pitch 5 um" }
+      ]
+    },
+    {
+      "id": "red-komodo-6k", "brand": "RED", "model": "KOMODO 6K", "category": "cine", "mount": "RF",
+      "sensorWidthMM": 27.03, "sensorHeightMM": 14.26, "verified": true,
+      "source": "https://docs.red.com/955-0190_v1.3/955-0190_v1.3_REV-1.3_RED_PS_KOMODO_Operation_Guide/Content/A_TechSpecs/Specs_KOMODO_6K.htm",
+      "modes": [
+        { "id": "6k-179", "name": "6K 17:9", "widthMM": 27.03, "heightMM": 14.26, "resolution": { "width": 6144, "height": 3240 }, "verified": true },
+        { "id": "6k-239", "name": "6K 2.4:1", "widthMM": 27.03, "heightMM": 11.26, "resolution": { "width": 6144, "height": 2560 }, "verified": false },
+        { "id": "4k-179", "name": "4K 17:9 (recorte)", "widthMM": 18.02, "heightMM": 9.50, "resolution": { "width": 4096, "height": 2160 }, "verified": false }
+      ]
+    },
+    {
+      "id": "sony-venice-2-8k", "brand": "Sony", "model": "VENICE 2 (8K)", "category": "cine", "mount": "PL / E",
+      "sensorWidthMM": 35.9, "sensorHeightMM": 24.0, "verified": false,
+      "source": "https://pro.sony/en_AU/products/digital-cinema-cameras/venice2",
+      "modes": [
+        { "id": "8k6-32", "name": "8.6K 3:2 FF", "widthMM": 35.9, "heightMM": 24.0, "resolution": { "width": 8640, "height": 5760 }, "verified": false },
+        { "id": "8k2-179", "name": "8.2K 17:9 FF", "widthMM": 34.0, "heightMM": 17.9, "resolution": { "width": 8192, "height": 4320 }, "verified": false },
+        { "id": "5k8-179", "name": "5.8K 17:9 S35", "widthMM": 24.1, "heightMM": 12.7, "resolution": { "width": 5792, "height": 3056 }, "verified": false },
+        { "id": "5k8-65", "name": "5.8K 6:5 S35 (anamorfico)", "widthMM": 24.1, "heightMM": 20.1, "resolution": { "width": 5792, "height": 4854 }, "verified": false }
+      ]
+    },
+    {
+      "id": "sony-fx6", "brand": "Sony", "model": "FX6", "category": "cine", "mount": "E",
+      "sensorWidthMM": 35.7, "sensorHeightMM": 20.1, "verified": false,
+      "source": "https://www.newsshooter.com/2021/03/11/sony-fx6-review/",
+      "modes": [
+        { "id": "uhd-ff", "name": "4K UHD FF", "widthMM": 35.7, "heightMM": 20.1, "resolution": { "width": 3840, "height": 2160 }, "verified": false, "scaled": true },
+        { "id": "uhd-s35", "name": "4K UHD S35 (recorte)", "widthMM": 23.8, "heightMM": 13.4, "resolution": { "width": 3840, "height": 2160 }, "verified": false, "scaled": true }
+      ]
+    },
+    {
+      "id": "sony-fx3", "brand": "Sony", "model": "FX3", "category": "cine", "mount": "E",
+      "sensorWidthMM": 35.6, "sensorHeightMM": 23.8, "verified": true,
+      "source": "https://www.newsshooter.com/2021/02/24/sony-fx3-announced/",
+      "modes": [
+        { "id": "uhd-ff", "name": "4K UHD FF", "widthMM": 35.6, "heightMM": 20.0, "resolution": { "width": 3840, "height": 2160 }, "verified": false, "scaled": true },
+        { "id": "uhd-120-crop", "name": "4K 120p (recorte 1.1x)", "widthMM": 32.4, "heightMM": 18.2, "resolution": { "width": 3840, "height": 2160 }, "verified": false, "scaled": true },
+        { "id": "hd-s35", "name": "HD Super 35 (recorte 1.5x)", "widthMM": 23.7, "heightMM": 13.3, "resolution": { "width": 1920, "height": 1080 }, "verified": false, "scaled": true, "note": "Segun Newsshooter el modo S35 solo graba HD" }
+      ]
+    },
+    {
+      "id": "sony-fx30", "brand": "Sony", "model": "FX30", "category": "cine", "mount": "E",
+      "sensorWidthMM": 23.5, "sensorHeightMM": 15.6, "verified": false,
+      "source": "https://www.dpreview.com/reviews/sony-fx30-initial-review",
+      "modes": [
+        { "id": "uhd", "name": "4K UHD (sobremuestreo 6K)", "widthMM": 23.3, "heightMM": 13.1, "resolution": { "width": 3840, "height": 2160 }, "verified": false, "scaled": true },
+        { "id": "uhd-120", "name": "4K 120p (recorte 1.6x)", "widthMM": 21.2, "heightMM": 11.9, "resolution": { "width": 3840, "height": 2160 }, "verified": false, "scaled": true }
+      ]
+    },
+    {
+      "id": "sony-a7s3", "brand": "Sony", "model": "Alpha 7S III", "category": "mirrorless", "mount": "E",
+      "sensorWidthMM": 35.6, "sensorHeightMM": 23.8, "verified": false,
+      "source": "https://www.bhphotovideo.com/explora/video/features/the-a7s-iii-compared",
+      "modes": [
+        { "id": "uhd-ff", "name": "4K UHD FF", "widthMM": 35.6, "heightMM": 20.0, "resolution": { "width": 3840, "height": 2160 }, "verified": false, "scaled": true },
+        { "id": "hd-s35", "name": "HD Super 35 (recorte 1.5x)", "widthMM": 23.7, "heightMM": 13.3, "resolution": { "width": 1920, "height": 1080 }, "verified": false, "scaled": true }
+      ]
+    },
+    {
+      "id": "sony-a1", "brand": "Sony", "model": "Alpha 1", "category": "mirrorless", "mount": "E",
+      "sensorWidthMM": 35.9, "sensorHeightMM": 24.0, "verified": false,
+      "source": "https://www.sony.com/electronics/interchangeable-lens-cameras/ilce-1",
+      "modes": [
+        { "id": "8k", "name": "8K UHD FF", "widthMM": 35.9, "heightMM": 20.2, "resolution": { "width": 7680, "height": 4320 }, "verified": false },
+        { "id": "uhd-s35", "name": "4K UHD S35 (recorte 1.5x)", "widthMM": 23.9, "heightMM": 13.5, "resolution": { "width": 3840, "height": 2160 }, "verified": false, "scaled": true }
+      ]
+    },
+    {
+      "id": "canon-c70", "brand": "Canon", "model": "EOS C70", "category": "cine", "mount": "RF",
+      "sensorWidthMM": 26.2, "sensorHeightMM": 13.8, "verified": true,
+      "source": "https://nofilmschool.com/canon-eos-c70",
+      "modes": [
+        { "id": "4k-dci", "name": "4K DCI S35", "widthMM": 26.2, "heightMM": 13.8, "resolution": { "width": 4096, "height": 2160 }, "verified": true },
+        { "id": "uhd", "name": "4K UHD S35", "widthMM": 24.6, "heightMM": 13.8, "resolution": { "width": 3840, "height": 2160 }, "verified": false },
+        { "id": "2k-s16", "name": "2K recorte (S16)", "widthMM": 13.1, "heightMM": 6.9, "resolution": { "width": 2048, "height": 1080 }, "verified": false }
+      ]
+    },
+    {
+      "id": "canon-c300-3", "brand": "Canon", "model": "EOS C300 Mark III", "category": "cine", "mount": "EF / PL",
+      "sensorWidthMM": 26.2, "sensorHeightMM": 13.8, "verified": false,
+      "source": "https://www.usa.canon.com/shop/p/eos-c300-mark-iii",
+      "modes": [
+        { "id": "4k-dci", "name": "4K DCI S35", "widthMM": 26.2, "heightMM": 13.8, "resolution": { "width": 4096, "height": 2160 }, "verified": false },
+        { "id": "2k-s16", "name": "2K recorte (S16)", "widthMM": 13.1, "heightMM": 6.9, "resolution": { "width": 2048, "height": 1080 }, "verified": false }
+      ]
+    },
+    {
+      "id": "canon-r5", "brand": "Canon", "model": "EOS R5", "category": "mirrorless", "mount": "RF",
+      "sensorWidthMM": 36.0, "sensorHeightMM": 24.0, "verified": false,
+      "source": "https://www.usa.canon.com/shop/p/eos-r5",
+      "modes": [
+        { "id": "8k-dci", "name": "8K DCI FF", "widthMM": 36.0, "heightMM": 19.0, "resolution": { "width": 8192, "height": 4320 }, "verified": false },
+        { "id": "4k-crop", "name": "4K DCI recorte APS-C (1.6x)", "widthMM": 22.5, "heightMM": 11.9, "resolution": { "width": 4096, "height": 2160 }, "verified": false }
+      ]
+    },
+    {
+      "id": "bmd-pocket-6k", "brand": "Blackmagic", "model": "Pocket Cinema Camera 6K", "category": "cine", "mount": "EF",
+      "sensorWidthMM": 23.10, "sensorHeightMM": 12.99, "verified": true,
+      "source": "https://www.engadget.com/2019-08-26-blackmagic-bmpcc-6k-review-peerless-video-power.html",
+      "modes": [
+        { "id": "6k-169", "name": "6K 16:9", "widthMM": 23.10, "heightMM": 12.99, "resolution": { "width": 6144, "height": 3456 }, "verified": true },
+        { "id": "6k-24", "name": "6K 2.4:1", "widthMM": 23.10, "heightMM": 9.62, "resolution": { "width": 6144, "height": 2560 }, "verified": false },
+        { "id": "5k7-179", "name": "5.7K 17:9", "widthMM": 21.60, "heightMM": 11.37, "resolution": { "width": 5744, "height": 3024 }, "verified": false },
+        { "id": "2k8-ana", "name": "2.8K Anamorfico 4:3 (recorte)", "widthMM": 10.79, "heightMM": 8.24, "resolution": { "width": 2868, "height": 2192 }, "verified": false }
+      ]
+    },
+    {
+      "id": "bmd-ursa-mini-pro-12k", "brand": "Blackmagic", "model": "URSA Mini Pro 12K", "category": "cine", "mount": "PL",
+      "sensorWidthMM": 27.03, "sensorHeightMM": 14.25, "verified": true,
+      "source": "https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs/W-URSA-34",
+      "modes": [
+        { "id": "12k-dci", "name": "12K DCI 17:9", "widthMM": 27.03, "heightMM": 14.25, "resolution": { "width": 12288, "height": 6480 }, "verified": true },
+        { "id": "12k-24", "name": "12K 2.4:1", "widthMM": 27.03, "heightMM": 11.24, "resolution": { "width": 12288, "height": 5112 }, "verified": true },
+        { "id": "8k-dci", "name": "8K DCI (sensor completo)", "widthMM": 27.03, "heightMM": 14.25, "resolution": { "width": 8192, "height": 4320 }, "verified": false, "scaled": true }
+      ]
+    },
+    {
+      "id": "bmd-cinema-camera-6k", "brand": "Blackmagic", "model": "Cinema Camera 6K", "category": "cine", "mount": "L",
+      "sensorWidthMM": 36.0, "sensorHeightMM": 24.0, "verified": true,
+      "source": "https://www.blackmagicdesign.com/products/blackmagiccinemacamera/techspecs/W-CIN-17",
+      "modes": [
+        { "id": "6k-og", "name": "6K 3:2 Open Gate", "widthMM": 36.0, "heightMM": 24.0, "resolution": { "width": 6048, "height": 4032 }, "verified": true },
+        { "id": "6k-179", "name": "6K 17:9", "widthMM": 36.0, "heightMM": 19.05, "resolution": { "width": 6048, "height": 3200 }, "verified": false },
+        { "id": "4k-s35", "name": "4K DCI S35 (recorte)", "widthMM": 24.4, "heightMM": 12.9, "resolution": { "width": 4096, "height": 2160 }, "verified": false }
+      ]
+    },
+    {
+      "id": "bmd-ursa-cine-12k-lf", "brand": "Blackmagic", "model": "URSA Cine 12K LF", "category": "cine", "mount": "PL / LPL",
+      "sensorWidthMM": 35.64, "sensorHeightMM": 23.32, "verified": false,
+      "source": "https://cameradecision.com/compare/Canon-EOS-C70-vs-Blackmagic-URSA-Cine-12K-LF-Body",
+      "modes": [
+        { "id": "12k-og", "name": "12K 3:2 Open Gate", "widthMM": 35.64, "heightMM": 23.32, "resolution": { "width": 12288, "height": 8040 }, "verified": false },
+        { "id": "8k-s35", "name": "8K S35 (recorte)", "widthMM": 23.76, "heightMM": 12.53, "resolution": { "width": 8192, "height": 4320 }, "verified": false }
+      ]
+    },
+    {
+      "id": "pana-s1h", "brand": "Panasonic", "model": "Lumix S1H", "category": "mirrorless", "mount": "L",
+      "sensorWidthMM": 35.6, "sensorHeightMM": 23.8, "verified": false,
+      "source": "https://www.panasonic.com/global/consumer/lumix/s1h.html",
+      "modes": [
+        { "id": "6k-32", "name": "6K 3:2 FF", "widthMM": 35.6, "heightMM": 23.8, "resolution": { "width": 5952, "height": 3968 }, "verified": false },
+        { "id": "uhd-ff", "name": "4K UHD FF", "widthMM": 35.6, "heightMM": 20.0, "resolution": { "width": 3840, "height": 2160 }, "verified": false, "scaled": true },
+        { "id": "uhd-s35", "name": "4K UHD S35 (recorte)", "widthMM": 23.7, "heightMM": 13.3, "resolution": { "width": 3840, "height": 2160 }, "verified": false, "scaled": true }
+      ]
+    },
+    {
+      "id": "pana-gh6", "brand": "Panasonic", "model": "Lumix GH6", "category": "mirrorless", "mount": "MFT",
+      "sensorWidthMM": 17.3, "sensorHeightMM": 13.0, "verified": false,
+      "source": "https://www.panasonic.com/global/consumer/lumix/gh6.html",
+      "modes": [
+        { "id": "5k8-og", "name": "5.8K 4:3 Open Gate", "widthMM": 17.3, "heightMM": 13.0, "resolution": { "width": 5760, "height": 4320 }, "verified": false },
+        { "id": "5k7-179", "name": "5.7K 17:9", "widthMM": 17.3, "heightMM": 9.1, "resolution": { "width": 5728, "height": 3024 }, "verified": false },
+        { "id": "c4k", "name": "C4K 17:9", "widthMM": 17.3, "heightMM": 9.1, "resolution": { "width": 4096, "height": 2160 }, "verified": false, "scaled": true }
+      ]
+    },
+    {
+      "id": "pana-gh7", "brand": "Panasonic", "model": "Lumix GH7", "category": "mirrorless", "mount": "MFT",
+      "sensorWidthMM": 17.3, "sensorHeightMM": 13.0, "verified": true,
+      "source": "https://apotelyt.com/camera-specs/panasonic-gh7-sensor-size",
+      "modes": [
+        { "id": "5k8-og", "name": "5.8K 4:3 Open Gate", "widthMM": 17.3, "heightMM": 13.0, "resolution": { "width": 5760, "height": 4320 }, "verified": false },
+        { "id": "5k7-179", "name": "5.7K 17:9", "widthMM": 17.3, "heightMM": 9.1, "resolution": { "width": 5728, "height": 3024 }, "verified": false },
+        { "id": "uhd", "name": "4K UHD 16:9", "widthMM": 17.3, "heightMM": 9.7, "resolution": { "width": 3840, "height": 2160 }, "verified": false, "scaled": true }
+      ]
+    },
+    {
+      "id": "nikon-z9", "brand": "Nikon", "model": "Z9", "category": "mirrorless", "mount": "Z",
+      "sensorWidthMM": 35.9, "sensorHeightMM": 23.9, "verified": false,
+      "source": "https://www.nikonusa.com/p/z-9/1669/overview",
+      "modes": [
+        { "id": "8k", "name": "8K UHD FX", "widthMM": 35.9, "heightMM": 20.2, "resolution": { "width": 7680, "height": 4320 }, "verified": false },
+        { "id": "uhd-dx", "name": "4K UHD DX (recorte 1.5x)", "widthMM": 23.5, "heightMM": 13.2, "resolution": { "width": 3840, "height": 2160 }, "verified": false, "scaled": true }
+      ]
+    },
+    {
+      "id": "nikon-zr", "brand": "Nikon", "model": "ZR", "category": "cine", "mount": "Z",
+      "sensorWidthMM": 35.9, "sensorHeightMM": 23.9, "verified": true,
+      "source": "https://www.dpreview.com/reviews/0337761917/3",
+      "modes": [
+        { "id": "6k", "name": "6K 16:9 FX (R3D NE)", "widthMM": 35.9, "heightMM": 20.2, "resolution": { "width": 6048, "height": 3402 }, "verified": false },
+        { "id": "uhd-dx", "name": "4K UHD DX (recorte 1.5x)", "widthMM": 23.5, "heightMM": 13.2, "resolution": { "width": 3840, "height": 2160 }, "verified": false, "scaled": true }
+      ]
+    },
+    {
+      "id": "dji-ronin-4d-8k", "brand": "DJI", "model": "Ronin 4D (Zenmuse X9-8K)", "category": "cine", "mount": "DL / L / E / M",
+      "sensorWidthMM": 36.0, "sensorHeightMM": 24.0, "verified": true,
+      "source": "https://www.dji.com/ronin-4d/specs",
+      "modes": [
+        { "id": "8k-179", "name": "8K 17:9 FF", "widthMM": 36.0, "heightMM": 19.0, "resolution": { "width": 8192, "height": 4320 }, "verified": false },
+        { "id": "4k-s35", "name": "4K 17:9 S35 (recorte)", "widthMM": 24.0, "heightMM": 12.7, "resolution": { "width": 4096, "height": 2160 }, "verified": false, "scaled": true }
+      ]
+    },
+    {
+      "id": "dji-ronin-4d-6k", "brand": "DJI", "model": "Ronin 4D (Zenmuse X9-6K)", "category": "cine", "mount": "DL / L / E / M",
+      "sensorWidthMM": 36.0, "sensorHeightMM": 24.0, "verified": true,
+      "source": "https://www.dji.com/ronin-4d/specs",
+      "modes": [
+        { "id": "6k-179", "name": "6K 17:9 FF", "widthMM": 36.0, "heightMM": 19.0, "resolution": { "width": 6016, "height": 3168 }, "verified": false }
+      ]
+    },
+    {
+      "id": "fuji-xh2s", "brand": "Fujifilm", "model": "X-H2S", "category": "mirrorless", "mount": "X",
+      "sensorWidthMM": 23.5, "sensorHeightMM": 15.6, "verified": false,
+      "source": "https://www.fujifilm-x.com/global/products/cameras/x-h2s/specifications/",
+      "modes": [
+        { "id": "6k2-32", "name": "6.2K 3:2 Open Gate", "widthMM": 23.5, "heightMM": 15.6, "resolution": { "width": 6240, "height": 4160 }, "verified": false },
+        { "id": "uhd", "name": "4K UHD 16:9", "widthMM": 23.5, "heightMM": 13.2, "resolution": { "width": 3840, "height": 2160 }, "verified": false, "scaled": true }
+      ]
+    },
+    {
+      "id": "fuji-gfx100-2", "brand": "Fujifilm", "model": "GFX100 II", "category": "mirrorless", "mount": "G",
+      "sensorWidthMM": 43.8, "sensorHeightMM": 32.9, "verified": false,
+      "source": "https://www.fujifilm-x.com/global/products/cameras/gfx100-ii/specifications/",
+      "modes": [
+        { "id": "uhd-gf", "name": "4K UHD GF (formato medio)", "widthMM": 43.8, "heightMM": 24.6, "resolution": { "width": 3840, "height": 2160 }, "verified": false, "scaled": true },
+        { "id": "uhd-35", "name": "4K UHD 35mm (recorte)", "widthMM": 35.9, "heightMM": 20.2, "resolution": { "width": 3840, "height": 2160 }, "verified": false, "scaled": true }
+      ]
+    },
+    {
+      "id": "generic-formats", "brand": "Generico", "model": "Formatos de referencia", "category": "generic", "mount": "-",
+      "sensorWidthMM": 36.0, "sensorHeightMM": 24.0, "verified": true,
+      "source": "https://pro.sony/ue_US/technology/full-frame-sensor",
+      "modes": [
+        { "id": "ff", "name": "Full Frame 36x24", "widthMM": 36.0, "heightMM": 24.0, "resolution": { "width": 6000, "height": 4000 }, "verified": true },
+        { "id": "s35-3perf", "name": "Super 35 3-perf (16:9)", "widthMM": 24.89, "heightMM": 14.0, "resolution": { "width": 4096, "height": 2304 }, "verified": true },
+        { "id": "s35-4perf", "name": "Super 35 4-perf", "widthMM": 24.89, "heightMM": 18.66, "resolution": { "width": 4096, "height": 3072 }, "verified": false },
+        { "id": "apsc", "name": "APS-C 23.5x15.6", "widthMM": 23.5, "heightMM": 15.6, "resolution": { "width": 6000, "height": 3984 }, "verified": false },
+        { "id": "m43", "name": "Micro Cuatro Tercios", "widthMM": 17.3, "heightMM": 13.0, "resolution": { "width": 5184, "height": 3888 }, "verified": true },
+        { "id": "s16", "name": "Super 16", "widthMM": 12.52, "heightMM": 7.41, "resolution": { "width": 2048, "height": 1212 }, "verified": false },
+        { "id": "65-5perf", "name": "65 mm 5-perf", "widthMM": 52.48, "heightMM": 23.01, "resolution": { "width": 6560, "height": 2876 }, "verified": false }
+      ]
+    }
+  ],
+  "lenses": [
+    { "id": "zeiss-cp3", "brand": "ZEISS", "name": "CP.3", "kind": "prime", "coverage": "FF", "imageCircleMM": 46.3, "squeeze": 1.0,
+      "focalLengths": [15, 18, 21, 25, 28, 35, 50, 85, 100, 135], "verified": true, "source": "https://www.zeiss.com/cine/cp3" },
+    { "id": "cooke-s4i", "brand": "Cooke", "name": "S4/i", "kind": "prime", "coverage": "S35", "imageCircleMM": 33.0, "squeeze": 1.0,
+      "focalLengths": [12, 14, 16, 18, 21, 25, 27, 32, 35, 40, 50, 65, 75, 100, 135, 150, 180, 300], "verified": false,
+      "note": "Cooke indica 18 opticas 12-300 mm; lista individual no confirmada", "source": "https://cookeoptics.com/?p=2648" },
+    { "id": "arri-signature-prime", "brand": "ARRI", "name": "Signature Prime", "kind": "prime", "coverage": "LF", "imageCircleMM": 46.31, "squeeze": 1.0,
+      "focalLengths": [12, 15, 18, 21, 25, 29, 35, 40, 47, 58, 75, 95, 125, 150, 200, 280], "verified": true,
+      "source": "https://www.arrirental.com/resource/blob/225644/19851d0ec1bdff88d86e254dd71f34f3/signature-brochure-data.pdf" },
+    { "id": "sigma-cine-ff-hs", "brand": "Sigma", "name": "Cine FF High Speed", "kind": "prime", "coverage": "FF", "imageCircleMM": 43.3, "squeeze": 1.0,
+      "focalLengths": [14, 20, 24, 28, 35, 40, 50, 65, 85, 105, 135], "verified": true,
+      "note": "14 y 135 son T2; el resto T1.5", "source": "https://www.sigma-global.com/en/cine-lenses/ff-high-speed-prime/50_15/" },
+    { "id": "dzo-vespid", "brand": "DZOFilm", "name": "Vespid Prime", "kind": "prime", "coverage": "FF", "imageCircleMM": 45.5, "squeeze": 1.0,
+      "focalLengths": [12, 16, 21, 25, 35, 40, 50, 75, 90, 100, 125], "verified": false,
+      "note": "Fuente 2020 confirma 25/35/50/75/90/100/125; 12/16/21/40 son ampliaciones posteriores sin confirmar",
+      "source": "https://www.cined.com/jp/?p=162007" },
+    { "id": "canon-sumire", "brand": "Canon", "name": "CN-E Sumire Prime", "kind": "prime", "coverage": "FF", "imageCircleMM": 43.3, "squeeze": 1.0,
+      "focalLengths": [14, 20, 24, 35, 50, 85, 135], "verified": false, "source": "https://www.usa.canon.com/" },
+    { "id": "sirui-133-apsc", "brand": "Sirui", "name": "Anamorfico 1.33x APS-C", "kind": "prime", "coverage": "APS-C", "imageCircleMM": 28.4, "squeeze": 1.33,
+      "focalLengths": [24, 35, 50, 75], "verified": true, "source": "https://nofilmschool.com/sirui-launches-75mm-133x-anamorphic-lens" },
+    { "id": "sirui-venus-16", "brand": "Sirui", "name": "Venus 1.6x Full Frame", "kind": "prime", "coverage": "FF", "imageCircleMM": 43.3, "squeeze": 1.6,
+      "focalLengths": [35, 50, 75, 100, 150], "verified": true,
+      "note": "Existe tambien un 135 mm con squeeze 1.8x (ver lente aparte)", "source": "https://store.sirui.com/products/sirui-venus-anamorphic-lens-kit" },
+    { "id": "sirui-venus-135-18", "brand": "Sirui", "name": "Venus 135 mm 1.8x", "kind": "prime", "coverage": "FF", "imageCircleMM": 43.3, "squeeze": 1.8,
+      "focalLengths": [135], "verified": false, "source": "https://store.sirui.com/products/sirui-venus-anamorphic-lens-kit" },
+    { "id": "arri-master-anamorphic", "brand": "ARRI/ZEISS", "name": "Master Anamorphic 2x", "kind": "prime", "coverage": "S35 4:3", "imageCircleMM": 31.1, "squeeze": 2.0,
+      "focalLengths": [28, 35, 40, 50, 60, 75, 100, 135, 180], "verified": true,
+      "source": "https://arri.com/en/cine-lenses/arri-zeiss-fujinon-lenses/master-anamorphics/arri-master-anamorphic-technical-data" },
+    { "id": "cooke-anamorphic-i", "brand": "Cooke", "name": "Anamorphic/i 2x", "kind": "prime", "coverage": "S35 4:3", "imageCircleMM": 31.1, "squeeze": 2.0,
+      "focalLengths": [25, 32, 40, 50, 65, 75, 100, 135, 180, 300], "verified": false, "source": "https://cookeoptics.com/" },
+    { "id": "atlas-orion", "brand": "Atlas", "name": "Orion 2x", "kind": "prime", "coverage": "S35 4:3", "imageCircleMM": 31.1, "squeeze": 2.0,
+      "focalLengths": [25, 32, 40, 50, 65, 80, 100], "verified": false, "source": "https://atlaslensco.com/" },
+    { "id": "canon-rf-24-70", "brand": "Canon", "name": "RF 24-70 mm f/2.8L", "kind": "zoom", "coverage": "FF", "imageCircleMM": 43.3, "squeeze": 1.0,
+      "focalRange": { "min": 24, "max": 70 }, "verified": true, "source": "https://www.usa.canon.com/" },
+    { "id": "sony-fe-24-70-gm2", "brand": "Sony", "name": "FE 24-70 mm f/2.8 GM II", "kind": "zoom", "coverage": "FF", "imageCircleMM": 43.3, "squeeze": 1.0,
+      "focalRange": { "min": 24, "max": 70 }, "verified": true, "source": "https://electronics.sony.com/" },
+    { "id": "sigma-18-35", "brand": "Sigma", "name": "18-35 mm f/1.8 Art", "kind": "zoom", "coverage": "APS-C", "imageCircleMM": 28.4, "squeeze": 1.0,
+      "focalRange": { "min": 18, "max": 35 }, "verified": true, "source": "https://www.sigma-global.com/" },
+    { "id": "canon-rf-70-200", "brand": "Canon", "name": "RF 70-200 mm f/2.8L", "kind": "zoom", "coverage": "FF", "imageCircleMM": 43.3, "squeeze": 1.0,
+      "focalRange": { "min": 70, "max": 200 }, "verified": true, "source": "https://www.usa.canon.com/" },
+    { "id": "fujinon-premista-28-100", "brand": "Fujinon", "name": "Premista 28-100 mm T2.9", "kind": "zoom", "coverage": "LF", "imageCircleMM": 46.3, "squeeze": 1.0,
+      "focalRange": { "min": 28, "max": 100 }, "verified": false, "source": "https://www.fujifilm.com/" },
+    { "id": "angenieux-optimo-24-290", "brand": "Angenieux", "name": "Optimo 24-290 mm T2.8", "kind": "zoom", "coverage": "S35", "imageCircleMM": 31.4, "squeeze": 1.0,
+      "focalRange": { "min": 24, "max": 290 }, "verified": false, "source": "https://www.angenieux.com/" },
+    { "id": "free-focal", "brand": "Generico", "name": "Focal libre (esferica)", "kind": "zoom", "coverage": "any", "imageCircleMM": 0, "squeeze": 1.0,
+      "focalRange": { "min": 4, "max": 800 }, "verified": true, "note": "Para introducir cualquier focal" },
+    { "id": "free-focal-2x", "brand": "Generico", "name": "Focal libre anamorfica 2x", "kind": "zoom", "coverage": "any", "imageCircleMM": 0, "squeeze": 2.0,
+      "focalRange": { "min": 20, "max": 400 }, "verified": true, "note": "Para cualquier anamorfico 2x" }
+  ]
+}

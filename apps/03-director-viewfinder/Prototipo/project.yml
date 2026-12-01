@@ -1,0 +1,62 @@
+name: DirectorViewfinder
+options:
+  bundleIdPrefix: com.example.viewfinder
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: ""          # pon aquí tu Team ID para firmar en dispositivo
+targets:
+  DirectorViewfinder:
+    type: application
+    platform: iOS
+    sources:
+      - path: DirectorViewfinder
+    info:
+      path: DirectorViewfinder/Info.plist
+      properties:
+        CFBundleDisplayName: Visor
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: {}
+        UIRequiresFullScreen: true
+        UIStatusBarHidden: true
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationLandscapeRight
+          - UIInterfaceOrientationLandscapeLeft
+        NSCameraUsageDescription: "La cámara se usa para simular el encuadre de tu cámara de cine y capturar planos."
+        NSLocationWhenInUseUsageDescription: "La ubicación se guarda con cada plano para localizar las localizaciones del scouting."
+        NSPhotoLibraryAddUsageDescription: "Si lo activas, se guarda una copia de cada plano en Fotos."
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.viewfinder.DirectorViewfinder
+        GENERATE_INFOPLIST_FILE: NO
+        ENABLE_PREVIEWS: YES
+  DirectorViewfinderTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: DirectorViewfinderTests
+    dependencies:
+      - target: DirectorViewfinder
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.viewfinder.DirectorViewfinderTests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/DirectorViewfinder.app/DirectorViewfinder"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+schemes:
+  DirectorViewfinder:
+    build:
+      targets:
+        DirectorViewfinder: all
+        DirectorViewfinderTests: [test]
+    test:
+      targets:
+        - DirectorViewfinderTests
