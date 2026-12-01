@@ -1,0 +1,68 @@
+# Proyecto XcodeGen del prototipo MulticamMonitor.
+# Uso: brew install xcodegen && xcodegen generate && open MulticamMonitor.xcodeproj
+name: MulticamMonitor
+
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    # Modo de lenguaje Swift 5 (compilador Swift 5.9+ / Xcode 15+).
+    SWIFT_VERSION: "5.0"
+    # El prototipo usa async/await y actores, pero sin comprobación estricta de Sendable.
+    SWIFT_STRICT_CONCURRENCY: minimal
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+
+targets:
+  MulticamMonitor:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: MulticamMonitor
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.multicammonitor
+        TARGETED_DEVICE_FAMILY: "1,2"
+        CODE_SIGN_STYLE: Automatic
+        # Rellena tu Team ID para instalar en un dispositivo real (Multipeer, cámara y BLE no funcionan en el simulador).
+        DEVELOPMENT_TEAM: ""
+        GENERATE_INFOPLIST_FILE: NO
+    info:
+      path: MulticamMonitor/Info.plist
+      properties:
+        CFBundleDisplayName: Multicam
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: {}
+        UIApplicationSupportsIndirectInputEvents: true
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        # Modo "cámara": el iPhone graba y manda preview.
+        NSCameraUsageDescription: "Este iPhone se usa como cámara remota: graba vídeo y envía una vista previa al monitor."
+        NSMicrophoneUsageDescription: "Para grabar audio de referencia cuando este iPhone actúa como cámara."
+        # Red local: Multipeer (Bonjour), GoPro por HTTP y, en el futuro, Sony PTP/IP.
+        NSLocalNetworkUsageDescription: "Para descubrir y controlar cámaras (iPhone, GoPro, Sony) en la misma red Wi-Fi."
+        NSBonjourServices:
+          - _mcmon-cam._tcp
+          - _mcmon-cam._udp
+        # BLE: control de grabación de GoPro (y en el futuro DJI Osmo).
+        NSBluetoothAlwaysUsageDescription: "Para conectar con GoPro por Bluetooth y controlar la grabación."
+        # GoPro habla HTTP plano en 10.5.5.9:8080 (modo AP) y HTTPS autofirmado en COHN.
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+        # Las grabaciones del modo cámara se ven en la app Archivos.
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        UIRequiresPersistentWiFi: true
