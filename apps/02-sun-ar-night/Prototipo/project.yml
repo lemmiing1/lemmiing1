@@ -1,0 +1,56 @@
+# Generar el proyecto:  xcodegen generate   (requiere XcodeGen >= 2.38, Xcode 15+ / Swift 5.9+)
+name: SunARNight
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"          # modo de lenguaje Swift 5 (compilador 5.9+ de Xcode 15)
+    DEVELOPMENT_TEAM: ""          # pon aquí tu Team ID para instalar en un iPhone
+    CODE_SIGN_STYLE: Automatic
+targets:
+  SunARNight:
+    type: application
+    platform: iOS
+    sources:
+      - path: SunARNight
+    info:
+      path: SupportingFiles/Info.plist
+      properties:
+        CFBundleDisplayName: "Sol AR Noche"
+        CFBundleShortVersionString: "0.1.0"
+        CFBundleVersion: "1"
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UIRequiredDeviceCapabilities: [arkit]
+        NSCameraUsageDescription: "La cámara se usa para mostrar la trayectoria del sol en realidad aumentada y capturar el plano para la simulación nocturna."
+        NSLocationWhenInUseUsageDescription: "Tu ubicación se usa para calcular la posición del sol, el amanecer, el ocaso y la golden hour."
+        NSPhotoLibraryAddUsageDescription: "Para guardar en Fotos las simulaciones nocturnas que generes."
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.sunarnight
+        TARGETED_DEVICE_FAMILY: "1"
+        ENABLE_PREVIEWS: YES
+  SunARNightTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: SunARNightTests
+    dependencies:
+      - target: SunARNight
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.sunarnight.tests
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  SunARNight:
+    build:
+      targets:
+        SunARNight: all
+        SunARNightTests: [test]
+    test:
+      targets:
+        - SunARNightTests
+      gatherCoverageData: true
